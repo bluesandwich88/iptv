@@ -1,0 +1,225 @@
+#EXTM3U url-tvg="https://epg.deny.vip/sh/tel-epg.xml" x-tvg-url="https://epg.deny.vip/sh/tel-epg.xml"
+#EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海新闻综合.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",新闻综合
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001014/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方卫视.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001013/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方卫视.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001641/index.m3u8
+#EXTINF:-1 tvg-name="都市频道" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海都市.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",都市频道
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001015/index.m3u8
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/生活时尚.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",生活时尚
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001199/index.m3u8
+#EXTINF:-1 tvg-name="第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海第一财经.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",第一财经
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001017/index.m3u8
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方财经.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方财经
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001318/index.m3u8
+#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/法治天地.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",法治天地
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001195/index.m3u8
+#EXTINF:-1 tvg-name="五星体育" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/五星体育.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",五星体育
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001018/index.m3u8
+#EXTINF:-1 tvg-name="东方影视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方影视.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方影视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001016/index.m3u8
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/都市剧场.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",都市剧场
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001203/index.m3u8
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/乐游.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",乐游
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001200/index.m3u8
+#EXTINF:-1 tvg-name="多彩文体" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/c1/SiTV-%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%934K.png/revision/latest/scale-to-width-down/1000?cb=20260331062912&path-prefix=vi" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",多彩文体 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001490/index.m3u8
+#EXTINF:-1 tvg-name="多彩文体" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/c1/SiTV-%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%934K.png/revision/latest/scale-to-width-down/1000?cb=20260331062912&path-prefix=vi" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",多彩文体
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001193/index.m3u8
+#EXTINF:-1 tvg-name="上海教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/refs/heads/main/img/Shanghai6.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",上海教育
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001268/index.m3u8
+#EXTINF:-1 tvg-name="东方购物-1" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方购物.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方购物-1
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001039/index.m3u8
+#EXTINF:-1 tvg-name="东方购物-2" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方购物.png" group-title="上海" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东方购物-2
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001040/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV1.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-1
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001022/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV2.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-2
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001220/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV3.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-3
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001186/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV4.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-4
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001221/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV5.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-5
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001187/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV5plus.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-5+
+http://39.134.91.132:8112/000000000000/5000000011000031127/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV6.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-6
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001188/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV7.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-7
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001236/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV8.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-8
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001189/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV9.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-9
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001237/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV10.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-10
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001238/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV11.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-11
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001309/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV12.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-12
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001239/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV13.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-13
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001328/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV14.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-14
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001240/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV15.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-15
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001338/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV16.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-16
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001248/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV16.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-16 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001258/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV17.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-17
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001241/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV4K.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CCTV-4K 超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001451/index.m3u8
+#EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVdyjc.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",第一剧场
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001621/index.m3u8
+#EXTINF:-1 tvg-name="风云剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyjc.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",风云剧场
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001650/index.m3u8
+#EXTINF:-1 tvg-name="怀旧剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVhjjc.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",怀旧剧场
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001640/index.m3u8
+#EXTINF:-1 tvg-name="风云足球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyzq.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",风云足球
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001590/index.m3u8
+#EXTINF:-1 tvg-name="高尔夫网球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVgefwq.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",高尔夫网球
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001630/index.m3u8
+#EXTINF:-1 tvg-name="央视台球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVystq.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",央视台球
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001600/index.m3u8
+#EXTINF:-1 tvg-name="世界地理" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVsjdl.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",世界地理
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001620/index.m3u8
+#EXTINF:-1 tvg-name="风云音乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyyy.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",风云音乐
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001660/index.m3u8
+#EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVbqkj.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",兵器科技
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001610/index.m3u8
+#EXTINF:-1 tvg-name="女性时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVnxss.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",女性时尚
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001571/index.m3u8
+#EXTINF:-1 tvg-name="央视文化精品" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVyswhjp.png" group-title="央视生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",央视文化精品
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001670/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/湖南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",湖南卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001710/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/浙江卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",浙江卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001720/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/江苏卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",江苏卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001700/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/广东卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",广东卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001550/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/深圳卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",深圳卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001560/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/山东卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",山东卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001582/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/四川卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",四川卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001690/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/北京卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",北京卫视 4K超高清
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001510/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/湖南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",湖南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001026/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/浙江卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",浙江卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001023/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/江苏卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",江苏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001033/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/广东卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",广东卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001032/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/深圳卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",深圳卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001030/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/山东卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",山东卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001028/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/四川卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",四川卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001130/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/北京卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",北京卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001029/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/安徽卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",安徽卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001037/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/重庆卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",重庆卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001129/index.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/甘肃卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",甘肃卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001298/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/广西卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",广西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001224/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/贵州卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",贵州卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001184/index.m3u8
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/海南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",海南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001183/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/河北卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",河北卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001229/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/河南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",河南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001222/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/黑龙江卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",黑龙江卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001031/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/湖北卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",湖北卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001027/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/吉林卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",吉林卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001225/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/江西卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",江西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001034/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/辽宁卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",辽宁卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001035/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/内蒙古卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",内蒙古卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001068/index.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/宁夏卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",宁夏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001074/index.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/青海卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",青海卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001450/index.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/山西卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",山西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001070/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/陕西卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",陕西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001067/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/天津卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",天津卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001036/index.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/西藏卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",西藏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001072/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/新疆卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",新疆卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001065/index.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/云南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",云南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001223/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东南卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",东南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001201/index.m3u8
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/三沙卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",三沙卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001185/index.m3u8
+#EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/延边卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",延边卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001470/index.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/兵团卫视.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",兵团卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001066/index.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC动作电影.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CHC动作电影
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001580/index.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC家庭影院.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CHC家庭影院
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001570/index.m3u8
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC影迷电影.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CHC影迷电影
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001581/index.m3u8
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/cftx.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",财富天下
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001219/index.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/jyjs.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",金鹰纪实
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001230/index.m3u8
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/游戏风云.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",游戏风云
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001192/index.m3u8
+#EXTINF:-1 tvg-name="家庭理财" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/家庭理财.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",家庭理财
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001278/index.m3u8
+#EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/金色学堂.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",金色学堂
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001194/index.m3u8
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/klcd.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",快乐垂钓
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001235/index.m3u8
+#EXTINF:-1 tvg-name="央广购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/央广购物.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",央广购物
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001420/index.m3u8
+#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/好享购物.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",好享购物
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001132/index.m3u8
+#EXTINF:-1 tvg-name="早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/zqjy.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",早期教育
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001680/index.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CGTN.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",CGTN
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001058/index.m3u8
+#EXTINF:-1 tvg-name="中国教育-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV1.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",中国教育-1
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001020/index.m3u8
+#EXTINF:-1 tvg-name="中国教育-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV2.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",中国教育-2
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001226/index.m3u8
+#EXTINF:-1 tvg-name="中国教育-4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV4.png" group-title="数字生活" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",中国教育-4
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001348/index.m3u8
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/动漫秀场.png" group-title="少儿" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",动漫秀场
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001196/index.m3u8
+#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/哈哈炫动.png" group-title="少儿" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",哈哈炫动
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001232/index.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/卡酷少儿.png" group-title="少儿" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",卡酷少儿
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001245/index.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/嘉佳卡通.png" group-title="少儿" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",嘉佳卡通
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001227/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/金鹰卡通.png" group-title="少儿" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",金鹰卡通
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001460/index.m3u8
+#EXTINF:-1 tvg-name="BesTV高清导视" tvg-logo="https://www.bestv.com.cn/web/_next/static/media/logo.5cd2aa29.png" group-title="BesTV" catchup="append" catchup-days="7" catchup-source="?starttime=${(b)timestamp}&endtime=${(e)timestamp}",BesTV高清导视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001162/index.m3u8

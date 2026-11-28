@@ -1,0 +1,410 @@
+[
+    {
+        "name": "新闻综合",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海新闻综合.png"
+    },
+    {
+        "name": "东方卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方卫视.png"
+    },
+    {
+        "name": "都市频道",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海都市.png"
+    },
+    {
+        "name": "东方影视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方影视.png"
+    },
+    {
+        "name": "第一财经",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/上海第一财经.png"
+    },
+    {
+        "name": "五星体育",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/五星体育.png"
+    },
+    {
+        "name": "东方购物",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方购物.png"
+    },
+    {
+        "name": "上海教育",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/refs/heads/main/img/Shanghai6.png"
+    },
+    {
+        "name": "东方财经",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东方财经.png"
+    },
+    {
+        "name": "CCTV-1",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV1.png"
+    },
+    {
+        "name": "CCTV-2",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV2.png"
+    },
+    {
+        "name": "CCTV-3",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV3.png"
+    },
+    {
+        "name": "CCTV-4",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV4.png"
+    },
+    {
+        "name": "CCTV-5",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV5.png"
+    },
+    {
+        "name": "CCTV-5+",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV5plus.png"
+    },
+    {
+        "name": "CCTV-6",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV6.png"
+    },
+    {
+        "name": "CCTV-7",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV7.png"
+    },
+    {
+        "name": "CCTV-8",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV8.png"
+    },
+    {
+        "name": "CCTV-9",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV9.png"
+    },
+    {
+        "name": "CCTV-10",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV10.png"
+    },
+    {
+        "name": "CCTV-11",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV11.png"
+    },
+    {
+        "name": "CCTV-12",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV12.png"
+    },
+    {
+        "name": "CCTV-13",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV13.png"
+    },
+    {
+        "name": "CCTV-14",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV14.png"
+    },
+    {
+        "name": "CCTV-15",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV15.png"
+    },
+    {
+        "name": "CCTV-16",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV16.png"
+    },
+    {
+        "name": "CCTV-17",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV17.png"
+    },
+    {
+        "name": "CCTV-4K",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTV4K.png"
+    },
+    {
+        "name": "第一剧场",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVdyjc.png"
+    },
+    {
+        "name": "风云剧场",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyjc.png"
+    },
+    {
+        "name": "怀旧剧场",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVhjjc.png"
+    },
+    {
+        "name": "世界地理",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVsjdl.png"
+    },
+    {
+        "name": "风云音乐",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyyy.png"
+    },
+    {
+        "name": "兵器科技",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVbqkj.png"
+    },
+    {
+        "name": "风云足球",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVfyzq.png"
+    },
+    {
+        "name": "高尔夫网球",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVgefwq.png"
+    },
+    {
+        "name": "女性时尚",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVnxss.png"
+    },
+    {
+        "name": "央视文化精品",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVyswhjp.png"
+    },
+    {
+        "name": "央视台球",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CCTVystq.png"
+    },
+    {
+        "name": "CHC动作电影",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC动作电影.png"
+    },
+    {
+        "name": "CHC家庭影院",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC家庭影院.png"
+    },
+    {
+        "name": "CHC影迷电影",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CHC影迷电影.png"
+    },
+    {
+        "name": "早期教育",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/zqjy.png"
+    },
+    {
+        "name": "重庆卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/重庆卫视.png"
+    },
+    {
+        "name": "四川卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/四川卫视.png"
+    },
+    {
+        "name": "贵州卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/贵州卫视.png"
+    },
+    {
+        "name": "湖南卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/湖南卫视.png"
+    },
+    {
+        "name": "广东卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/广东卫视.png"
+    },
+    {
+        "name": "深圳卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/深圳卫视.png"
+    },
+    {
+        "name": "天津卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/天津卫视.png"
+    },
+    {
+        "name": "湖北卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/湖北卫视.png"
+    },
+    {
+        "name": "辽宁卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/辽宁卫视.png"
+    },
+    {
+        "name": "安徽卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/安徽卫视.png"
+    },
+    {
+        "name": "浙江卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/浙江卫视.png"
+    },
+    {
+        "name": "山东卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/山东卫视.png"
+    },
+    {
+        "name": "北京卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/北京卫视.png"
+    },
+    {
+        "name": "江苏卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/江苏卫视.png"
+    },
+    {
+        "name": "黑龙江卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/黑龙江卫视.png"
+    },
+    {
+        "name": "河北卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/河北卫视.png"
+    },
+    {
+        "name": "云南卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/云南卫视.png"
+    },
+    {
+        "name": "江西卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/江西卫视.png"
+    },
+    {
+        "name": "东南卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/东南卫视.png"
+    },
+    {
+        "name": "海南卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/海南卫视.png"
+    },
+    {
+        "name": "吉林卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/吉林卫视.png"
+    },
+    {
+        "name": "甘肃卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/甘肃卫视.png"
+    },
+    {
+        "name": "河南卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/河南卫视.png"
+    },
+    {
+        "name": "内蒙古卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/内蒙古卫视.png"
+    },
+    {
+        "name": "陕西卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/陕西卫视.png"
+    },
+    {
+        "name": "广西卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/广西卫视.png"
+    },
+    {
+        "name": "青海卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/青海卫视.png"
+    },
+    {
+        "name": "新疆卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/新疆卫视.png"
+    },
+    {
+        "name": "西藏卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/西藏卫视.png"
+    },
+    {
+        "name": "宁夏卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/宁夏卫视.png"
+    },
+    {
+        "name": "山西卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/山西卫视.png"
+    },
+    {
+        "name": "兵团卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/兵团卫视.png"
+    },
+    {
+        "name": "延边卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/延边卫视.png"
+    },
+    {
+        "name": "三沙卫视",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/三沙卫视.png"
+    },
+    {
+        "name": "CGTN",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/CGTN.png"
+    },
+    {
+        "name": "中国教育-1",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV1.png"
+    },
+    {
+        "name": "中国教育-2",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV2.png"
+    },
+    {
+        "name": "中国教育-4",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/CETV4.png"
+    },
+    {
+        "name": "家庭理财",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/家庭理财.png"
+    },
+    {
+        "name": "金鹰纪实",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/jyjs.png"
+    },
+    {
+        "name": "都市剧场",
+        "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/都市剧场.png"
+    },
+    {
+        "name": "多彩文体",
+        "logo": "https://static.wikia.nocookie.net/logos/images/c/c1/SiTV-%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%934K.png/revision/latest/scale-to-width-down/1000?cb=20260331062912&path-prefix=vi"
+    },
+    {
+        "name": "金色学堂",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/金色学堂.png"
+    },
+    {
+        "name": "法治天地",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/法治天地.png"
+    },
+    {
+        "name": "生活时尚",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/生活时尚.png"
+    },
+    {
+        "name": "乐游",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/乐游.png"
+    },
+    {
+        "name": "游戏风云",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/游戏风云.png"
+    },
+    {
+        "name": "快乐垂钓",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/klcd.png"
+    },
+    {
+        "name": "财富天下",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/cftx.png"
+    },
+    {
+        "name": "好享购物",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/好享购物.png"
+    },
+    {
+        "name": "央广购物",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/央广购物.png"
+    },
+    {
+        "name": "卡酷少儿",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/卡酷少儿.png"
+    },
+    {
+        "name": "嘉佳卡通",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/嘉佳卡通.png"
+    },
+    {
+        "name": "金鹰卡通",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/金鹰卡通.png"
+    },
+    {
+        "name": "动漫秀场",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/动漫秀场.png"
+    },
+    {
+        "name": "哈哈炫动",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/哈哈炫动.png"
+    },
+    {
+        "name": "财富天下",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/cftx.png"
+    },
+    {
+        "name": "BesTV",
+        "logo": "https://www.bestv.com.cn/web/_next/static/media/logo.5cd2aa29.png"
+    },
+    {
+        "name": "聚鲨环球精选",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/%E8%81%9A%E9%B2%A8%E7%8E%AF%E7%90%83%E7%B2%BE%E9%80%89.png"
+    }
+]
