@@ -336,10 +336,6 @@
         "logo": "https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/都市剧场.png"
     },
     {
-        "name": "多彩文体",
-        "logo": "https://static.wikia.nocookie.net/logos/images/c/c1/SiTV-%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%934K.png/revision/latest/scale-to-width-down/1000?cb=20260331062912&path-prefix=vi"
-    },
-    {
         "name": "金色学堂",
         "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/金色学堂.png"
     },
@@ -396,7 +392,19 @@
         "logo": "https://www.bestv.com.cn/web/_next/static/media/logo.5cd2aa29.png"
     },
     {
+        "name": "游戏风云",
+        "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/游戏风云.png"
+    },
+    {
+        "name": "多彩文体",
+        "logo": "https://static.wikia.nocookie.net/logos/images/c/c1/SiTV-%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%934K.png/revision/latest/scale-to-width-down/1000?cb=20260331062912&path-prefix=vi"
+    },
+    {
         "name": "聚鲨环球精选",
         "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/%E8%81%9A%E9%B2%A8%E7%8E%AF%E7%90%83%E7%B2%BE%E9%80%89.png"
+    },
+    {
+        "name": "智力体育",
+        "logo": "https://static.wikia.nocookie.net/logos/images/e/e6/SiTV-%E6%99%BA%E5%8A%9B%E4%BD%93%E8%82%B2_logo.png/revision/latest?cb=20261229045409&path-prefix=vi"
     }
 ]
